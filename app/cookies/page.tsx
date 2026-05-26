@@ -97,9 +97,6 @@ export default function CookiesPage() {
               </section>
 
               <section className="pt-8 border-t border-border">
-                <p className="text-sm text-muted-foreground">
-                  Utolsó frissítés: {currentYear}. március
-                </p>
               </section>
             </div>
           </div>

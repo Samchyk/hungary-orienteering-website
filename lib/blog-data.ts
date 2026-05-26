@@ -199,7 +199,7 @@ annál jobb eredményre számíthatsz.
   },
   {
     id: '11',
-    slug: 'es-kozbeni-orientacio-feluditések',
+    slug: 'futas-kozbeni-orientacio',
     title: 'Orientáció középen futás közben - Felülvizsgálat',
     excerpt: 'Megtanulni az orientáció fenntartásáról az utolsó percekben.',
     topic: 'Alapok',
