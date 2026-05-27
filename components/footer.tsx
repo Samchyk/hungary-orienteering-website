@@ -67,7 +67,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="text-center text-xs text-muted-foreground">
-          © {currentYear} Hungarytajfutas. contact@hungarytajfutas.com.
+          © {currentYear} Hungarytajfutas. info@hungarytajfutas.com.
         </div>
       </div>
     </footer>
